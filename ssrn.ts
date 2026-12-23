@@ -74,9 +74,10 @@ const formatSSRNDataAsAttachment = (ssrnData: Partial<ParsedSSRNEntry>): Message
     title_link: ssrnData.url,
     text: (ssrnData.summary ?? "") + (ssrnData.doi ? `  \nDOI: ${ssrnData.doi}` : ''),
     footer: ssrnData.categories ?? 'SSRN',
-    footer_icon: 'https://ssrn.com/favicon.ico',
+    footer_icon: 'https://papers.ssrn.com/favicon.ico',
     ts: ssrnData.date ? `${ssrnData.date}` : undefined,
-    color: '#b31b1b',
+    // SSRN's blue, from its logo.
+    color: '#154881',
   };
 }
 
